@@ -1,0 +1,213 @@
+/* wish overlay */
+#wishOverlay {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(0,0,0,0.4);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+#wishOverlay.active {
+  display: block;
+}
+
+
+/* wish panel */
+#wishPanel {
+  background: linear-gradient(180deg, #fff1f5, #ffffff);
+  margin: 90px auto 0;
+  width: 100%;
+  max-width: 1200px;
+  height: 550px;
+  border-radius: 0 0 32px 32px;
+  padding: 20px 60px 60px;
+  box-shadow: 0 40px 60px rgba(0, 0, 0, 0.15);
+
+  overflow-y: auto;
+
+  /*tago scroll bar*/
+  flex: 1;
+  scrollbar-width: none;
+  -ms-overflow-style:s none;
+}
+
+.wish-panel::-webkit-scrollbar {
+  display: none;
+}
+
+.wish-login-panel {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  padding-top: 100px;
+  justify-content: center;
+}
+
+.wish-login {
+  width: 30%;
+}
+
+/* header */
+
+.wish-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.wish-header h2 {
+  padding: 30px;
+  letter-spacing: 4px;
+  font-size: 22px;
+  color: #e75a7c;
+}
+
+#closeWish {
+  font-size: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #111;
+}
+
+
+/* product grid */
+.wish-product-grid {
+  margin-top: 15px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+
+
+
+/* product card */
+
+#wishPanel .wish-product-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 24px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(231, 90, 124, 0.25);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  will-change: transform;
+
+  height: auto;
+  justify-content: space-evenly;
+}
+
+#wishPanel .wish-product-card:hover {
+  transform: scale(1.10);
+  box-shadow: 0 32px 64px rgba(231, 90, 124, 0.35);
+}
+
+
+/* product image */
+
+.product-image-wish {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 18px;
+  margin-bottom: 18px;
+  background: linear-gradient(135deg, #ffd6e1, #ffe9f0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.product-image-wish img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.wish-buttons{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.wish-buttons button{
+  background: #E4879E;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 11px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Poppins', sans-serif;
+}
+
+.wish-buttons button:hover {
+  background: #d96c87;
+}
+
+.wish-product-card h3 {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #111;
+}
+
+.wish-product-card p {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #777;
+}
+
+.presyo{
+  display: flex;
+  justify-content: flex-start;
+  margin-left: 18px;
+  margin-top: 10px;
+  color:#111;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+#wishMessage{
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%) translateY(-20px);
+
+  background: #f06292;
+  color: black;
+  padding: 10px 25px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+}
+
+#wishMessage.show{
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+  z-index: 999;
+}
+
+
+/*Sa nav bar para pink sya*/
+.nav-link-wish {
+  color: #111;
+  padding: 10px 18px;
+  border-radius: 999px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.nav-link-wish.new-active {
+  color: #ec5f87;
+}

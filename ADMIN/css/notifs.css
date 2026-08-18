@@ -1,0 +1,166 @@
+
+
+.nav-icon {
+    position: relative;
+    cursor: pointer;
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    top: calc(100% + 12px);
+    right: 0;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.15);
+    width: 300px;
+    z-index: 9999;
+    overflow: hidden;
+    animation: fadeDown 0.15s ease;
+}
+
+.dropdown.open {
+    display: block;
+}
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.dropdown-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 16px 8px;
+    font-weight: 600;
+    font-size: 16px;
+    color: #111;
+    font-family: 'Poppins', sans-serif;
+}
+
+.mark-read-btn {
+    font-size: 12px;
+    font-weight: 500;
+    color: #e91e8c;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.mark-read-btn:hover {
+    background: #fce4f3;
+}
+
+.dropdown-divider {
+    height: 1px;
+    background: #f0f0f0;
+    margin: 0 8px;
+}
+
+.notif-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 16px;
+    cursor: pointer;
+    transition: background 0.1s;
+    border-radius: 8px;
+    margin: 2px 4px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.notif-item:hover {
+    background: #fce4f3;
+}
+
+.notif-icon-circle {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #fce4f3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: #e91e8c;
+    font-size: 16px;
+}
+
+.notif-text p {
+    font-size: 13px;
+    color: #111;
+    margin: 0 0 2px;
+    line-height: 1.4;
+}
+
+.notif-text span {
+    font-size: 11px;
+    color: #999;
+}
+
+.unread-dot {
+    width: 9px;
+    height: 9px;
+    background: #e91e8c;
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-left: auto;
+}
+
+/* ── Profile Dropdown ── */
+
+.admin-profile {
+    position: relative;
+    cursor: pointer;
+}
+
+.profile-dropdown {
+    display: none;
+    position: absolute;
+    top: calc(100% + 12px);
+    right: 0;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.15);
+    width: 180px;
+    z-index: 9999;
+    overflow: hidden;
+    animation: fadeDown 0.15s ease;
+    font-family: 'Poppins', sans-serif;
+}
+
+.profile-dropdown.open {
+    display: block;
+}
+
+.profile-dropdown a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 16px;
+    font-size: 13px;
+    color: #333;
+    text-decoration: none;
+    transition: background 0.1s;
+}
+
+.profile-dropdown a:hover {
+    background: #fce4f3;
+    color: #e91e8c;
+}
+
+.profile-dropdown a i {
+    width: 16px;
+    color: #e91e8c;
+}

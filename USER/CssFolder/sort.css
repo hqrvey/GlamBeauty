@@ -1,0 +1,51 @@
+
+
+.sort-wrapper {
+  margin-right: 10px;
+  position: relative; 
+}
+
+
+.sort-toggle {
+  background: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 6px 14px rgba(0,0,0,.15);
+  transition: .3s ease;
+}
+
+.sort-toggle:hover {
+  background: #ec5f87;
+  color: #fff;
+}
+
+
+
+@media (max-width: 768px) {
+
+  .sort-wrapper {
+    margin-right: 0;
+    width: 100%;
+  }
+
+  .sort-toggle {
+    width: 100%;
+    justify-content: center;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .sort-toggle {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+
+}

@@ -1,0 +1,105 @@
+.nav-icons {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* search wrapper */
+.search-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-width: 40px;
+}
+
+/* search input hidden by default */
+#searchInput {
+  position: absolute;
+  right: 0;
+  width: 0;
+  opacity: 0;
+  padding: 8px 0;
+  border: none;
+  outline: none;
+  border-bottom: 1px solid transparent;
+  background: #FFF0F4;
+  color: #333;
+  font-size: 15px;
+  transition: width 0.4s ease, opacity 0.3s ease, padding 0.3s ease, border-color 0.3s ease;
+  z-index: 2;
+}
+
+/* search icon */
+#searchTrigger {
+  position: relative;
+  z-index: 3;
+  cursor: pointer;
+  transition: transform 0.4s ease, color 0.3s ease;
+}
+
+#wishBtn,
+#bagBtn,
+#profileBtn {
+  transition: opacity 0.3s ease;
+}
+
+/* expanded search */
+.nav-icons.search-active #searchInput {
+  width: 220px;
+  opacity: 1;
+  padding: 8px 35px 8px 12px;
+  border-bottom: 1px solid #ec5f87;
+}
+
+/* hide other icons when expanded */
+.nav-icons.search-active #wishBtn,
+.nav-icons.search-active #bagBtn {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* move search icon slightly */
+.nav-icons.search-active #searchTrigger {
+  color: #ec5f87;
+  transform: translateX(-10px);
+}
+
+/* live results dropdown */
+#searchResults {
+  position: absolute;
+  top: 120%;
+  right: 0;
+  width: 220px;
+  max-height: 250px;
+  overflow-y: auto;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  display: none;
+  z-index: 10;
+}
+
+/* each result */
+.search-result-item {
+  display: block;
+  padding: 10px 12px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.search-result-item:hover {
+  background: #fff0f4;
+  color: #ec5f87;
+}
+
+/* no result text */
+.search-no-result {
+  padding: 10px 12px;
+  font-size: 14px;
+  color: #888;
+}

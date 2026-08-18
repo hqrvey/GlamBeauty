@@ -1,0 +1,119 @@
+.no-scroll {
+        overflow: hidden;
+        height: 100%;
+    }
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  min-height: 100%;
+  background: rgba(0,0,0,0.5);
+
+  display: none; 
+  justify-content: center;
+  align-items: center;
+  margin-top: -120px;
+
+  z-index: 9999;
+}
+
+.modal {
+  background: #fff;
+  width: 500px;
+  max-width: 100%;
+  height: 500px;              
+  max-height: 80vh; 
+  border-radius: 10px;
+  padding: 20px;
+  animation: fadeIn 0.3s ease;
+
+  display: flex;              
+  flex-direction: column;     
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modal-title {
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.modal-close {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.modal-body {
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+.modal-footer {
+  text-align: right;
+}
+
+.modal-footer button {
+  background: #E4879E;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.modal-footer button:hover {
+  background: #d96c87;
+}
+
+.modal-close {
+  background: #FFF0F4;
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #E4879E;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.modal-close:hover {
+  background: #ffc3cf;
+  transform: rotate(90deg);
+}
+
+/* optional animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Scrollbar alisin*/
+#termsContent {
+  overflow-y: auto;
+  scrollbar-width: none; 
+}
+
+#termsContent::-webkit-scrollbar {
+  display: none; 
+}
+
+#termsContent p {
+  margin: 0 0 5px 0; 
+  padding: 5px;
+}
+
+#termsContent p:first-child {
+  margin-top: 10px;
+}

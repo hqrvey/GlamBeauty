@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 99999;
+}
+
+.card {
+    background: linear-gradient(180deg, #fff1f5, #ffffff);
+    border-radius: 24px;
+    padding: 32px 24px;
+    width: 100%;
+    max-width: 360px;
+
+    text-align: center;
+
+    box-shadow: 0 20px 50px rgba(231, 90, 124, 0.25);
+
+    animation: modalFade 0.3s ease;
+}
+
+.image-box {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #ffd6e1, #ffe9f0);
+    border-radius: 18px;
+
+    margin: 0 auto 1rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.success-icon {
+    font-size: 40px;
+    color: #E4879E;
+}
+
+.title {
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #e75a7c;
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 1.4rem;
+}
+
+.order-box {
+    background: #fff;
+    border-radius: 18px;
+    padding: 14px;
+    margin-bottom: 1.4rem;
+
+    box-shadow: 0 6px 20px rgba(231, 90, 124, 0.12);
+}
+
+.order-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin: 10px;
+    padding-bottom: 10px;
+
+    border-bottom: 1px solid #ffe4ec;
+}
+
+.product-name {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.product-desc {
+    font-size: 11px;
+    color: #888;
+    align-self: self-start;
+}
+
+.price {
+    font-weight: 700;
+    color: #e75a7c;
+}
+
+.location {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.location p {
+    font-size: 12px;
+    color: #777;
+}
+
+.location-icon {
+    color: #E4879E;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: linear-gradient(135deg, #e4879e, #d96c87);
+    color: #fff;
+
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn:active {
+    transform: scale(0.96);
+}
+
+.btn i {
+    margin-right: 6px;
+}
+
+.link {
+    margin-top: 10px;
+    font-size: 12px;
+    color: #E4879E;
+    cursor: pointer;
+}
+
+.link:hover {
+    text-decoration: underline;
+}
+
+@keyframes modalFade {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.product-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: left;
+    justify-content: flex-start;
+}

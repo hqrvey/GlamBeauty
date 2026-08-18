@@ -1,0 +1,404 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f8f8f8;
+    color: #333;
+}
+
+/* Main Wrapper */
+.main-wrapper {
+    margin-left: 0;
+    padding: 30px;
+    min-height: 100vh;
+    transition: margin-left 0.3s ease;
+}
+
+.main-wrapper.shift {
+    margin-left: 250px;
+}
+
+/*  Settings */
+.settings-wrap {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+}
+
+/* Settings Side Nav */
+.settings-nav {
+    width: 210px;
+    flex-shrink: 0;
+    background: #fff;
+    border-radius: 14px;
+    padding: 20px 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    position: sticky;
+    top: 90px;
+}
+
+.settings-nav-title {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #aaa;
+    padding: 0 10px;
+    margin-bottom: 10px;
+}
+
+.settings-nav-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #555;
+    text-decoration: none;
+    transition: background 0.15s, color 0.15s;
+    margin-bottom: 2px;
+}
+
+#pubdets{
+    padding: 5px 0px;
+}
+
+.settings-nav-link i {
+    width: 18px;
+    text-align: center;
+    font-size: 14px;
+    color: #bbb;
+    transition: color 0.15s;
+}
+
+.settings-nav-link:hover {
+    background: #fce4f3;
+    color: #e91e8c;
+}
+
+.settings-nav-link:hover i {
+    color: #e91e8c;
+}
+
+.settings-nav-link.active {
+    background: #fce4f3;
+    color: #e91e8c;
+    font-weight: 600;
+}
+
+.settings-nav-link.active i {
+    color: #e91e8c;
+}
+
+/* Settings Content Area */
+.settings-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+/* Section */
+.settings-section {
+    scroll-margin-top: 90px;
+}
+
+.section-header {
+    margin-bottom: 14px;
+}
+
+.section-header h2 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #222;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.section-header h2 i {
+    color: #e91e8c;
+    font-size: 16px;
+}
+
+.section-header p {
+    font-size: 13px;
+    color: #999;
+    margin-top: 3px;
+    margin-left: 26px;
+}
+
+/* Settings Card */
+.settings-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    margin-bottom: 16px;
+}
+
+/* Form Grid */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-group.full {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 10px 14px;
+    border: 1.5px solid #eee;
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    background: #fafafa;
+    outline: none;
+    transition: border-color 0.15s, background 0.15s;
+    resize: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #e91e8c;
+    background: #fff;
+}
+
+/*  Password Eye Toggle */
+.input-eye {
+    position: relative;
+}
+
+.input-eye input {
+    width: 100%;
+    padding-right: 40px;
+}
+
+.input-eye i {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #bbb;
+    font-size: 14px;
+    transition: color 0.15s;
+}
+
+.input-eye i:hover {
+    color: #e91e8c;
+}
+
+/* Toggle List */
+.toggle-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.toggle-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 0;
+    border-bottom: 1px solid #f5f5f5;
+}
+
+.toggle-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.toggle-item:first-child {
+    padding-top: 0;
+}
+
+.toggle-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    padding-right: 16px;
+}
+
+.toggle-label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 2px;
+}
+
+.toggle-desc {
+    font-size: 12px;
+    color: #aaa;
+}
+
+.pay-icon {
+    font-size: 20px;
+    color: #e91e8c;
+    width: 28px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+/* Toggle Switch */
+.toggle-switch {
+    position: relative;
+    display: inline-block;
+    width: 46px;
+    height: 26px;
+    flex-shrink: 0;
+}
+
+.toggle-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    inset: 0;
+    background: #ddd;
+    border-radius: 26px;
+    transition: background 0.2s;
+}
+
+.slider::before {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    left: 3px;
+    top: 3px;
+    background: #fff;
+    border-radius: 50%;
+    transition: transform 0.2s;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+}
+
+.toggle-switch input:checked+.slider {
+    background: #e91e8c;
+}
+
+.toggle-switch input:checked+.slider::before {
+    transform: translateX(20px);
+}
+
+/* Card Footer */
+.card-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid #f5f5f5;
+}
+
+
+/* ── Primary Button ── */
+.btn-primary {
+    padding: 10px 28px;
+    background: #e75480;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.15s, transform 0.1s;
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+}
+
+.btn-primary:active {
+    transform: scale(0.98);
+}
+
+.btn-primary-forgot {
+    padding: 10px 28px;
+    background: #555;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.15s, transform 0.1s;
+
+}
+
+.btn-primary-forgot:hover {
+    opacity: 0.9;
+}
+
+.btn-primary-forgot:active {
+    transform: scale(0.98);
+}
+
+
+/*  Responsive */
+@media (max-width: 768px) {
+
+    .main-wrapper,
+    .main-wrapper.shift {
+        margin-left: 0;
+        padding: 16px;
+    }
+
+    .settings-wrap {
+        flex-direction: column;
+    }
+
+    .settings-nav {
+        width: 100%;
+        position: static;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        padding: 12px;
+    }
+
+    .settings-nav-title {
+        width: 100%;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group.full {
+        grid-column: 1;
+    }
+}
